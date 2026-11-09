@@ -1,893 +1,893 @@
 {
-  "updatedAt": "2026-11-02T08:37:07.715Z",
+  "updatedAt": "2026-11-09T08:51:23.591Z",
   "results": {
     "https://claude.ai": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:32.439Z"
+      "checkedAt": "2026-11-09T08:50:56.783Z"
     },
     "https://chatgpt.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:32.439Z"
+      "checkedAt": "2026-11-09T08:50:56.783Z"
     },
     "https://gemini.google.com": {
       "status": 0,
       "ok": false,
       "error": "fetch failed",
-      "checkedAt": "2026-11-02T08:36:32.439Z"
+      "checkedAt": "2026-11-09T08:50:56.783Z"
     },
     "https://grok.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:32.439Z"
+      "checkedAt": "2026-11-09T08:50:56.783Z"
     },
     "https://www.genspark.ai": {
       "status": 403,
       "ok": false,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:32.439Z"
+      "checkedAt": "2026-11-09T08:50:56.783Z"
     },
     "https://copilot.microsoft.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:32.439Z"
+      "checkedAt": "2026-11-09T08:50:56.783Z"
     },
     "https://www.meta.ai": {
       "status": 403,
       "ok": false,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:32.439Z"
+      "checkedAt": "2026-11-09T08:50:56.783Z"
     },
     "https://chat.mistral.ai": {
       "status": 403,
       "ok": false,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:32.439Z"
+      "checkedAt": "2026-11-09T08:50:56.783Z"
     },
     "https://chat.deepseek.com": {
       "status": 202,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:35.213Z"
+      "checkedAt": "2026-11-09T08:50:59.566Z"
     },
     "https://character.ai": {
       "status": 403,
       "ok": false,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:35.214Z"
+      "checkedAt": "2026-11-09T08:50:59.566Z"
     },
     "https://poe.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:35.214Z"
+      "checkedAt": "2026-11-09T08:50:59.566Z"
     },
     "https://kimi.ai": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:35.214Z"
+      "checkedAt": "2026-11-09T08:50:59.566Z"
     },
     "https://chat.qwenlm.ai": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:35.214Z"
+      "checkedAt": "2026-11-09T08:50:59.566Z"
     },
     "https://www.doubao.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:35.214Z"
+      "checkedAt": "2026-11-09T08:50:59.566Z"
     },
     "https://pi.ai": {
       "status": 403,
       "ok": false,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:35.214Z"
+      "checkedAt": "2026-11-09T08:50:59.566Z"
     },
     "https://huggingface.co/chat": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:35.214Z"
+      "checkedAt": "2026-11-09T08:50:59.566Z"
     },
     "https://www.perplexity.ai": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:37.273Z"
+      "checkedAt": "2026-11-09T08:51:01.314Z"
     },
     "https://you.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:37.273Z"
+      "checkedAt": "2026-11-09T08:51:01.314Z"
     },
     "https://www.phind.com": {
       "status": 403,
       "ok": false,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:37.273Z"
+      "checkedAt": "2026-11-09T08:51:01.314Z"
     },
     "https://consensus.app": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:37.273Z"
+      "checkedAt": "2026-11-09T08:51:01.314Z"
     },
     "https://liner.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:37.273Z"
+      "checkedAt": "2026-11-09T08:51:01.314Z"
     },
     "https://wrtn.ai": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:37.273Z"
+      "checkedAt": "2026-11-09T08:51:01.314Z"
     },
     "https://clova-x.naver.com": {
       "status": 0,
       "ok": false,
       "error": "fetch failed",
-      "checkedAt": "2026-11-02T08:36:37.273Z"
+      "checkedAt": "2026-11-09T08:51:01.314Z"
     },
     "https://kakaoenterprise.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:37.273Z"
+      "checkedAt": "2026-11-09T08:51:01.314Z"
     },
     "https://www.sktelekom.com/ai": {
       "status": 0,
       "ok": false,
       "error": "fetch failed",
-      "checkedAt": "2026-11-02T08:36:41.842Z"
+      "checkedAt": "2026-11-09T08:51:02.549Z"
     },
     "https://www.midjourney.com": {
       "status": 403,
       "ok": false,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:41.842Z"
+      "checkedAt": "2026-11-09T08:51:02.549Z"
     },
     "https://labs.openai.com": {
       "status": 0,
       "ok": false,
       "error": "fetch failed",
-      "checkedAt": "2026-11-02T08:36:41.842Z"
+      "checkedAt": "2026-11-09T08:51:02.549Z"
     },
     "https://stability.ai": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:41.842Z"
+      "checkedAt": "2026-11-09T08:51:02.550Z"
     },
     "https://firefly.adobe.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:41.842Z"
+      "checkedAt": "2026-11-09T08:51:02.550Z"
     },
     "https://ideogram.ai": {
-      "status": 403,
-      "ok": false,
+      "status": 200,
+      "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:41.842Z"
+      "checkedAt": "2026-11-09T08:51:02.550Z"
     },
     "https://playground.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:41.842Z"
+      "checkedAt": "2026-11-09T08:51:02.550Z"
     },
     "https://leonardo.ai": {
       "status": 403,
       "ok": false,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:41.842Z"
+      "checkedAt": "2026-11-09T08:51:02.550Z"
     },
     "https://www.krea.ai": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:43.883Z"
+      "checkedAt": "2026-11-09T08:51:04.254Z"
     },
     "https://flux1.ai": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:43.883Z"
+      "checkedAt": "2026-11-09T08:51:04.255Z"
     },
     "https://runwayml.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:43.883Z"
+      "checkedAt": "2026-11-09T08:51:04.255Z"
     },
     "https://pika.art": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:43.883Z"
+      "checkedAt": "2026-11-09T08:51:04.255Z"
     },
     "https://klingai.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:43.883Z"
+      "checkedAt": "2026-11-09T08:51:04.255Z"
     },
     "https://sora.com": {
       "status": 403,
       "ok": false,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:43.884Z"
+      "checkedAt": "2026-11-09T08:51:04.255Z"
     },
     "https://lumalabs.ai/dream-machine": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:43.884Z"
+      "checkedAt": "2026-11-09T08:51:04.255Z"
     },
     "https://hailuoai.video": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:43.884Z"
+      "checkedAt": "2026-11-09T08:51:04.255Z"
     },
     "https://www.synthesia.io": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:45.189Z"
+      "checkedAt": "2026-11-09T08:51:05.727Z"
     },
     "https://invideo.io": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:45.189Z"
+      "checkedAt": "2026-11-09T08:51:05.727Z"
     },
     "https://www.d-id.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:45.190Z"
+      "checkedAt": "2026-11-09T08:51:05.727Z"
     },
     "https://labs.google/whisk": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:45.190Z"
+      "checkedAt": "2026-11-09T08:51:05.727Z"
     },
     "https://www.canva.com": {
       "status": 403,
       "ok": false,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:45.190Z"
+      "checkedAt": "2026-11-09T08:51:05.727Z"
     },
     "https://www.capcut.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:45.190Z"
+      "checkedAt": "2026-11-09T08:51:05.727Z"
     },
     "https://magnific.ai": {
       "status": 403,
       "ok": false,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:45.190Z"
+      "checkedAt": "2026-11-09T08:51:05.727Z"
     },
     "https://www.remove.bg": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:45.190Z"
+      "checkedAt": "2026-11-09T08:51:05.727Z"
     },
     "https://clipdrop.co": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:46.251Z"
+      "checkedAt": "2026-11-09T08:51:07.163Z"
     },
     "https://www.adobe.com/kr/express": {
       "status": 403,
       "ok": false,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:46.251Z"
+      "checkedAt": "2026-11-09T08:51:07.163Z"
     },
     "https://www.topazlabs.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:46.251Z"
+      "checkedAt": "2026-11-09T08:51:07.163Z"
     },
     "https://designer.microsoft.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:46.251Z"
+      "checkedAt": "2026-11-09T08:51:07.163Z"
     },
     "https://www.tooooools.app": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:46.251Z"
+      "checkedAt": "2026-11-09T08:51:07.163Z"
     },
     "https://wwit.design": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:46.251Z"
+      "checkedAt": "2026-11-09T08:51:07.163Z"
     },
     "https://mobbin.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:46.251Z"
+      "checkedAt": "2026-11-09T08:51:07.163Z"
     },
     "https://www.awwwards.com": {
-      "status": 0,
+      "status": 403,
       "ok": false,
-      "error": "fetch failed",
-      "checkedAt": "2026-11-02T08:36:46.251Z"
+      "error": null,
+      "checkedAt": "2026-11-09T08:51:07.163Z"
     },
     "https://dribbble.com": {
       "status": 202,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:49.271Z"
+      "checkedAt": "2026-11-09T08:51:08.959Z"
     },
     "https://www.behance.net": {
       "status": 403,
       "ok": false,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:49.271Z"
+      "checkedAt": "2026-11-09T08:51:08.959Z"
     },
     "https://getdesign.md": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:49.271Z"
+      "checkedAt": "2026-11-09T08:51:08.959Z"
     },
     "https://www.figma.com/community": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:49.271Z"
+      "checkedAt": "2026-11-09T08:51:08.959Z"
     },
     "https://100films100posters.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:49.271Z"
+      "checkedAt": "2026-11-09T08:51:08.959Z"
     },
     "https://colorhunt.co": {
       "status": 403,
       "ok": false,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:49.271Z"
+      "checkedAt": "2026-11-09T08:51:08.959Z"
     },
     "https://noonnu.cc": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:49.271Z"
+      "checkedAt": "2026-11-09T08:51:08.959Z"
     },
     "https://www.freepik.com": {
       "status": 403,
       "ok": false,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:49.271Z"
+      "checkedAt": "2026-11-09T08:51:08.959Z"
     },
     "https://unsplash.com": {
       "status": 401,
       "ok": false,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:50.247Z"
+      "checkedAt": "2026-11-09T08:51:10.029Z"
     },
     "https://www.pexels.com": {
       "status": 403,
       "ok": false,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:50.248Z"
+      "checkedAt": "2026-11-09T08:51:10.029Z"
     },
     "https://www.flaticon.com": {
       "status": 403,
       "ok": false,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:50.248Z"
+      "checkedAt": "2026-11-09T08:51:10.029Z"
     },
     "https://mixkit.co": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:50.248Z"
+      "checkedAt": "2026-11-09T08:51:10.029Z"
     },
     "https://pngimg.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:50.248Z"
+      "checkedAt": "2026-11-09T08:51:10.029Z"
     },
     "https://giphy.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:50.248Z"
+      "checkedAt": "2026-11-09T08:51:10.029Z"
     },
     "https://suno.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:50.248Z"
+      "checkedAt": "2026-11-09T08:51:10.029Z"
     },
     "https://www.udio.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:50.248Z"
+      "checkedAt": "2026-11-09T08:51:10.029Z"
     },
     "https://www.aiva.ai": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:51.597Z"
+      "checkedAt": "2026-11-09T08:51:11.501Z"
     },
     "https://soundraw.io": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:51.597Z"
+      "checkedAt": "2026-11-09T08:51:11.501Z"
     },
     "https://mubert.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:51.597Z"
+      "checkedAt": "2026-11-09T08:51:11.501Z"
     },
     "https://boomy.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:51.597Z"
+      "checkedAt": "2026-11-09T08:51:11.501Z"
     },
     "https://www.myinstants.com/ko/index/br/": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:51.597Z"
+      "checkedAt": "2026-11-09T08:51:11.501Z"
     },
     "https://elevenlabs.io": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:51.597Z"
+      "checkedAt": "2026-11-09T08:51:11.501Z"
     },
     "https://murf.ai": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:51.597Z"
+      "checkedAt": "2026-11-09T08:51:11.501Z"
     },
     "https://www.heygen.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:51.597Z"
+      "checkedAt": "2026-11-09T08:51:11.501Z"
     },
     "https://www.descript.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:52.556Z"
+      "checkedAt": "2026-11-09T08:51:12.693Z"
     },
     "https://openai.com/research/whisper": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:52.556Z"
+      "checkedAt": "2026-11-09T08:51:12.693Z"
     },
     "https://speechify.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:52.556Z"
+      "checkedAt": "2026-11-09T08:51:12.693Z"
     },
     "https://claude.ai/code": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:52.556Z"
+      "checkedAt": "2026-11-09T08:51:12.693Z"
     },
     "https://cursor.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:52.556Z"
+      "checkedAt": "2026-11-09T08:51:12.693Z"
     },
     "https://github.com/features/copilot": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:52.556Z"
+      "checkedAt": "2026-11-09T08:51:12.693Z"
     },
     "https://devin.ai/desktop": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:52.556Z"
+      "checkedAt": "2026-11-09T08:51:12.693Z"
     },
     "https://replit.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:52.556Z"
+      "checkedAt": "2026-11-09T08:51:12.693Z"
     },
     "https://codeium.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:53.613Z"
+      "checkedAt": "2026-11-09T08:51:13.795Z"
     },
     "https://lovable.dev": {
       "status": 403,
       "ok": false,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:53.614Z"
+      "checkedAt": "2026-11-09T08:51:13.795Z"
     },
     "https://v0.dev": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:53.614Z"
+      "checkedAt": "2026-11-09T08:51:13.795Z"
     },
     "https://bolt.new": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:53.614Z"
+      "checkedAt": "2026-11-09T08:51:13.795Z"
     },
     "https://vercel.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:53.614Z"
+      "checkedAt": "2026-11-09T08:51:13.795Z"
     },
     "https://www.netlify.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:53.614Z"
+      "checkedAt": "2026-11-09T08:51:13.795Z"
     },
     "https://github.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:53.614Z"
+      "checkedAt": "2026-11-09T08:51:13.795Z"
     },
     "https://railway.app": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:53.614Z"
+      "checkedAt": "2026-11-09T08:51:13.795Z"
     },
     "https://render.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:54.673Z"
+      "checkedAt": "2026-11-09T08:51:14.826Z"
     },
     "https://pages.cloudflare.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:54.673Z"
+      "checkedAt": "2026-11-09T08:51:14.826Z"
     },
     "https://firebase.google.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:54.673Z"
+      "checkedAt": "2026-11-09T08:51:14.826Z"
     },
     "https://supabase.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:54.673Z"
+      "checkedAt": "2026-11-09T08:51:14.826Z"
     },
     "https://yozm.wishket.com/": {
       "status": 405,
       "ok": false,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:54.673Z"
+      "checkedAt": "2026-11-09T08:51:14.826Z"
     },
     "https://news.hada.io": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:54.673Z"
+      "checkedAt": "2026-11-09T08:51:14.826Z"
     },
     "https://medium.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:54.673Z"
+      "checkedAt": "2026-11-09T08:51:14.826Z"
     },
     "https://openrouter.ai": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:54.673Z"
+      "checkedAt": "2026-11-09T08:51:14.826Z"
     },
     "https://fal.ai": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:55.579Z"
+      "checkedAt": "2026-11-09T08:51:15.913Z"
     },
     "https://www.jasper.ai": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:55.579Z"
+      "checkedAt": "2026-11-09T08:51:15.913Z"
     },
     "https://www.copy.ai": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:55.579Z"
+      "checkedAt": "2026-11-09T08:51:15.913Z"
     },
     "https://www.grammarly.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:55.579Z"
+      "checkedAt": "2026-11-09T08:51:15.913Z"
     },
     "https://writesonic.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:55.579Z"
+      "checkedAt": "2026-11-09T08:51:15.913Z"
     },
     "https://rytr.me": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:55.579Z"
+      "checkedAt": "2026-11-09T08:51:15.913Z"
     },
     "https://gamma.app": {
       "status": 403,
       "ok": false,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:55.579Z"
+      "checkedAt": "2026-11-09T08:51:15.913Z"
     },
     "https://www.beautiful.ai": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:55.579Z"
+      "checkedAt": "2026-11-09T08:51:15.913Z"
     },
     "https://www.plusdocs.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:56.651Z"
+      "checkedAt": "2026-11-09T08:51:16.983Z"
     },
     "https://www.notion.so/product/ai": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:56.651Z"
+      "checkedAt": "2026-11-09T08:51:16.983Z"
     },
     "https://www.taskade.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:56.651Z"
+      "checkedAt": "2026-11-09T08:51:16.983Z"
     },
     "https://otter.ai": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:56.651Z"
+      "checkedAt": "2026-11-09T08:51:16.983Z"
     },
     "https://mem.ai": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:56.651Z"
+      "checkedAt": "2026-11-09T08:51:16.983Z"
     },
     "https://notebooklm.google.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:56.651Z"
+      "checkedAt": "2026-11-09T08:51:16.983Z"
     },
     "https://julius.ai": {
       "status": 403,
       "ok": false,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:56.651Z"
+      "checkedAt": "2026-11-09T08:51:16.983Z"
     },
     "https://elicit.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:56.651Z"
+      "checkedAt": "2026-11-09T08:51:16.983Z"
     },
     "https://huggingface.co": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:57.502Z"
+      "checkedAt": "2026-11-09T08:51:17.949Z"
     },
     "https://huggingface.co/papers": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:57.502Z"
+      "checkedAt": "2026-11-09T08:51:17.949Z"
     },
     "https://replicate.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:57.502Z"
+      "checkedAt": "2026-11-09T08:51:17.949Z"
     },
     "https://ollama.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:57.502Z"
+      "checkedAt": "2026-11-09T08:51:17.949Z"
     },
     "https://together.ai": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:57.502Z"
+      "checkedAt": "2026-11-09T08:51:17.949Z"
     },
     "https://lmstudio.ai": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:57.502Z"
+      "checkedAt": "2026-11-09T08:51:17.949Z"
     },
     "https://www.kaggle.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:57.502Z"
+      "checkedAt": "2026-11-09T08:51:17.949Z"
     },
     "https://platform.openai.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:36:57.502Z"
+      "checkedAt": "2026-11-09T08:51:17.949Z"
     },
     "https://console.anthropic.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:37:03.251Z"
+      "checkedAt": "2026-11-09T08:51:19.122Z"
     },
     "https://aistudio.google.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:37:03.251Z"
+      "checkedAt": "2026-11-09T08:51:19.122Z"
     },
     "https://groq.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:37:03.251Z"
+      "checkedAt": "2026-11-09T08:51:19.122Z"
     },
     "https://console.mistral.ai": {
-      "status": 0,
+      "status": 401,
       "ok": false,
-      "error": "fetch failed",
-      "checkedAt": "2026-11-02T08:37:03.251Z"
+      "error": null,
+      "checkedAt": "2026-11-09T08:51:19.122Z"
     },
     "https://cohere.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:37:03.251Z"
+      "checkedAt": "2026-11-09T08:51:19.122Z"
     },
     "https://wandb.ai": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:37:03.251Z"
+      "checkedAt": "2026-11-09T08:51:19.122Z"
     },
     "https://scale.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:37:03.251Z"
+      "checkedAt": "2026-11-09T08:51:19.122Z"
     },
     "https://www.coursera.org": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:37:03.251Z"
+      "checkedAt": "2026-11-09T08:51:19.122Z"
     },
     "https://www.udemy.com": {
       "status": 403,
       "ok": false,
       "error": null,
-      "checkedAt": "2026-11-02T08:37:05.811Z"
+      "checkedAt": "2026-11-09T08:51:21.639Z"
     },
     "https://www.kmooc.kr": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:37:05.811Z"
+      "checkedAt": "2026-11-09T08:51:21.639Z"
     },
     "https://www.deeplearning.ai": {
       "status": 403,
       "ok": false,
       "error": null,
-      "checkedAt": "2026-11-02T08:37:05.811Z"
+      "checkedAt": "2026-11-09T08:51:21.639Z"
     },
     "https://www.dmcreport.co.kr/": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:37:05.811Z"
+      "checkedAt": "2026-11-09T08:51:21.639Z"
     },
     "https://www.careet.net/": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:37:05.811Z"
+      "checkedAt": "2026-11-09T08:51:21.639Z"
     },
     "https://www.openads.co.kr/home": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:37:05.811Z"
+      "checkedAt": "2026-11-09T08:51:21.639Z"
     },
     "https://trendlite.stibee.com/": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:37:05.811Z"
+      "checkedAt": "2026-11-09T08:51:21.639Z"
     },
     "https://www.wiseapp.co.kr/": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:37:05.811Z"
+      "checkedAt": "2026-11-09T08:51:21.639Z"
     },
     "https://www.aitimes.com/": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:37:07.715Z"
+      "checkedAt": "2026-11-09T08:51:23.591Z"
     },
     "https://surfit.io/": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:37:07.715Z"
+      "checkedAt": "2026-11-09T08:51:23.591Z"
     },
     "https://vimeo.com/watch": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:37:07.715Z"
+      "checkedAt": "2026-11-09T08:51:23.591Z"
     },
     "https://transitionalhooks.com": {
       "status": 200,
       "ok": true,
       "error": null,
-      "checkedAt": "2026-11-02T08:37:07.715Z"
+      "checkedAt": "2026-11-09T08:51:23.591Z"
     }
   }
 }
